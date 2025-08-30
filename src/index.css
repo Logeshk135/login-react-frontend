@@ -1,13 +1,85 @@
-body {
+
+body, html {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('./assets/images/stone2.jpg');
+  font-size: 20px;
+  
+}
+
+.login-box {
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 310px;
+  height: 310px;
+  background: transparent;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border : 1px solid black;
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #0056b3;
+}
+
+.login-box p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #000;
+}
+
+.login-box a {
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.success {
+  margin-top: 10px;
+  font-weight: bold;
+  color: green;
+}
+
+.error {
+  margin-top: 10px;
+  font-weight: bold;
+  color: red;
 }
